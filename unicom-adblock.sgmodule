@@ -1,0 +1,13 @@
+#!name=中国联通 去开屏广告
+#!desc=拦截中国联通 App 开屏广告（smartad / m1.ad / upc.zztfly）。实测冷启动 4.5s → 1.15s，不影响登录/查询/缴费。
+#!system=ios
+
+[Rule]
+# 开屏广告配置/上报
+DOMAIN-SUFFIX,smartad.10010.com,REJECT,pre-matching
+# 开屏广告素材（图/视频，单次约 120KB）
+DOMAIN-SUFFIX,m1.ad.10010.com,REJECT,pre-matching
+# 联通 CDN 广告上报（119.188.x）
+DOMAIN-SUFFIX,upc.zztfly.com,REJECT,pre-matching
+# 备用：若日后又出现开屏广告，取消下面这行注释（整域拦截，可能影响配置下发）
+# DOMAIN-SUFFIX,zztfly.com,REJECT,pre-matching
