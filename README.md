@@ -15,7 +15,7 @@
 Surge → 模块 → 右上角 `+` → 从 URL 安装，粘贴对应 raw 链接：
 
 ```
-https://raw.githubusercontent.com/SaluteZFSN/surge-modules/main/unicom-adblock.sgmodule
+https://raw.githubusercontent.com/SaluteZFSN/surge-modules/main/zhongguoliantong.sgmodule
 ```
 
 ### 方式二：一次性安装所有模块
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/SaluteZFSN/surge-modules/main/unicom-adblock.s
 新建一个 `Modules.txt`（或任意名字）放进 iCloud，内容：
 
 ```
-https://raw.githubusercontent.com/SaluteZFSN/surge-modules/main/unicom-adblock.sgmodule
+https://raw.githubusercontent.com/SaluteZFSN/surge-modules/main/zhongguoliantong.sgmodule
 ```
 
 然后 Surge → 配置 → 当前配置 → 编辑，在 `[General]` 段加：
